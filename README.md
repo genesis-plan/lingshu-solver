@@ -169,6 +169,19 @@ Full terms in [LICENSE](LICENSE) · scope and pricing in
 
 ---
 
+### How to buy a commercial licence
+
+Free for non-commercial use (details above). For commercial use — a for-profit product, providing the capability to third parties, embedding in a commercial release, redistribution or hosting:
+
+1. Email **553420544@qq.com** (or open an issue) with your company / product name, intended use, deployment model (hosted or on-premise), expected volume, and whether you redistribute.
+2. We reply with the tier (Team / Enterprise / Flagship), the scope and a written quote.
+3. Sign the licence contract (e-signature supported), pay by corporate transfer, and receive an invoice for "software licence / technical service".
+
+Payment is by corporate account only. Tiers, SLA options and the full process are described in
+[06 · Commercial licence and pricing](docs/06-%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E4%B8%8E%E6%94%B6%E8%B4%B9.md).
+
+---
+
 ## Contact
 
 - Business / licence / feedback: 553420544@qq.com (or open an issue in this repository)
